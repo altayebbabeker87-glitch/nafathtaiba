@@ -1,0 +1,1132 @@
+[
+  {
+    "n": "أبشر أفراد",
+    "c": "أفراد",
+    "i": "🪪",
+    "u": "https://www.absher.sa",
+    "s": [
+      [
+        "تجديد الهوية الوطنية",
+        "المساعدة في معرفة شروط التجديد وحجز الموعد عند الحاجة"
+      ],
+      [
+        "خدمات الجواز السعودي",
+        "إرشاد إلى الإصدار والتجديد والتوصيل"
+      ],
+      [
+        "حجز المواعيد",
+        "المساعدة في اختيار موعد الأحوال أو المرور أو الجوازات"
+      ],
+      [
+        "خدمات المركبات",
+        "إرشاد إلى التجديد والتفويض والاستعلام"
+      ],
+      [
+        "الاستعلام عن المخالفات",
+        "توضيح طريقة الاطلاع والاعتراض"
+      ]
+    ],
+    "en": "Absher Individuals",
+    "se": [
+      [
+        "National ID renewal",
+        "Help with renewal requirements and booking appointments when needed"
+      ],
+      [
+        "Saudi passport services",
+        "Guidance on issuance, renewal and delivery"
+      ],
+      [
+        "Appointment booking",
+        "Help selecting civil affairs, traffic or passport appointments"
+      ],
+      [
+        "Vehicle services",
+        "Guidance on renewal, authorization and inquiries"
+      ],
+      [
+        "Traffic violation inquiries",
+        "Guidance on viewing and disputing violations"
+      ]
+    ]
+  },
+  {
+    "n": "أبشر أعمال",
+    "c": "أعمال",
+    "i": "🏢",
+    "u": "https://www.absher.sa",
+    "s": [
+      [
+        "إصدار الإقامة",
+        "مراجعة متطلبات إصدار إقامة العامل"
+      ],
+      [
+        "تجديد الإقامة",
+        "مراجعة صلاحية الوثائق والرسوم"
+      ],
+      [
+        "الخروج والعودة",
+        "إرشاد إلى إصدار التأشيرة حسب الأهلية"
+      ],
+      [
+        "الخروج النهائي",
+        "مراجعة الشروط والإجراءات"
+      ],
+      [
+        "نقل الخدمات",
+        "متابعة الإجراءات المتاحة بعد الموافقات"
+      ]
+    ],
+    "en": "Absher Business",
+    "se": [
+      [
+        "Residence permit issuance",
+        "Review employee residence permit requirements"
+      ],
+      [
+        "Residence permit renewal",
+        "Review document validity and fees"
+      ],
+      [
+        "Exit and re-entry",
+        "Guidance on visa issuance subject to eligibility"
+      ],
+      [
+        "Final exit",
+        "Review conditions and procedures"
+      ],
+      [
+        "Employee transfer",
+        "Follow available procedures after approvals"
+      ]
+    ]
+  },
+  {
+    "n": "قوى",
+    "c": "أعمال",
+    "i": "👥",
+    "u": "https://www.qiwa.sa",
+    "s": [
+      [
+        "نقل خدمات الموظف",
+        "مراجعة أهلية المنشأة والعامل"
+      ],
+      [
+        "توثيق عقود العمل",
+        "إعداد بيانات العقد ومراجعتها"
+      ],
+      [
+        "رخص العمل",
+        "مراجعة الإصدار والتجديد"
+      ],
+      [
+        "التأشيرات المهنية",
+        "مراجعة الرصيد والأهلية"
+      ],
+      [
+        "نطاقات والتوطين",
+        "متابعة مؤشرات المنشأة"
+      ],
+      [
+        "لوائح تنظيم العمل",
+        "المساعدة في إعداد البيانات"
+      ]
+    ],
+    "en": "Qiwa",
+    "se": [
+      [
+        "Employee transfer",
+        "Review employer and employee eligibility"
+      ],
+      [
+        "Employment contract documentation",
+        "Prepare and review contract information"
+      ],
+      [
+        "Work permits",
+        "Review issuance and renewal"
+      ],
+      [
+        "Professional visas",
+        "Review quota and eligibility"
+      ],
+      [
+        "Nitaqat and Saudization",
+        "Monitor establishment indicators"
+      ],
+      [
+        "Work regulations",
+        "Help prepare information"
+      ]
+    ]
+  },
+  {
+    "n": "مقيم",
+    "c": "أعمال",
+    "i": "🛂",
+    "u": "https://muqeem.sa",
+    "s": [
+      [
+        "إصدار الإقامة",
+        "مراجعة بيانات العامل والمتطلبات"
+      ],
+      [
+        "تجديد الإقامة",
+        "متابعة الصلاحية والشروط"
+      ],
+      [
+        "تأشيرات الخروج والعودة",
+        "المساعدة في الإجراءات"
+      ],
+      [
+        "الخروج النهائي",
+        "مراجعة أهلية الإصدار"
+      ],
+      [
+        "تقارير المقيمين",
+        "إرشاد للمفوض إلى التقارير المتاحة"
+      ]
+    ],
+    "en": "Muqeem",
+    "se": [
+      [
+        "Residence permit issuance",
+        "Review employee details and requirements"
+      ],
+      [
+        "Residence permit renewal",
+        "Monitor validity and conditions"
+      ],
+      [
+        "Exit and re-entry visas",
+        "Help with procedures"
+      ],
+      [
+        "Final exit",
+        "Review issuance eligibility"
+      ],
+      [
+        "Resident reports",
+        "Guide authorized representatives to available reports"
+      ]
+    ]
+  },
+  {
+    "n": "مدد",
+    "c": "أعمال",
+    "i": "💳",
+    "u": "https://mudad.com.sa",
+    "s": [
+      [
+        "حماية الأجور",
+        "مراجعة ملفات الأجور"
+      ],
+      [
+        "إدارة الرواتب",
+        "تنظيم بيانات الرواتب"
+      ],
+      [
+        "تبرير المخالفات",
+        "المساعدة في مراجعة التنبيهات والردود"
+      ]
+    ],
+    "en": "Mudad",
+    "se": [
+      [
+        "Wage protection",
+        "Review wage files"
+      ],
+      [
+        "Payroll management",
+        "Organize payroll data"
+      ],
+      [
+        "Violation justification",
+        "Help review alerts and responses"
+      ]
+    ]
+  },
+  {
+    "n": "مساند",
+    "c": "أفراد",
+    "i": "🏠",
+    "u": "https://musaned.com.sa",
+    "s": [
+      [
+        "تأشيرة العمالة المنزلية",
+        "مراجعة شروط الاستحقاق"
+      ],
+      [
+        "عقود الاستقدام",
+        "شرح خيارات التعاقد"
+      ],
+      [
+        "نقل خدمات العمالة المنزلية",
+        "مراجعة الشروط والموافقات"
+      ],
+      [
+        "متابعة طلب الاستقدام",
+        "إرشاد إلى حالة الطلب"
+      ]
+    ],
+    "en": "Musaned",
+    "se": [
+      [
+        "Domestic worker visa",
+        "Review eligibility conditions"
+      ],
+      [
+        "Recruitment contracts",
+        "Explain contracting options"
+      ],
+      [
+        "Domestic worker transfer",
+        "Review conditions and approvals"
+      ],
+      [
+        "Recruitment request tracking",
+        "Guidance on request status"
+      ]
+    ]
+  },
+  {
+    "n": "أجير",
+    "c": "أعمال",
+    "i": "🧰",
+    "u": "https://ajeer.qiwa.sa",
+    "s": [
+      [
+        "تصاريح العمل المؤقت",
+        "مراجعة نوع التصريح والأهلية"
+      ],
+      [
+        "إشعارات أجير",
+        "المساعدة في إعداد بيانات الطلب"
+      ]
+    ],
+    "en": "Ajeer",
+    "se": [
+      [
+        "Temporary work permits",
+        "Review permit type and eligibility"
+      ],
+      [
+        "Ajeer notices",
+        "Help prepare application data"
+      ]
+    ]
+  },
+  {
+    "n": "التأمينات الاجتماعية",
+    "c": "أعمال",
+    "i": "🛡️",
+    "u": "https://www.gosi.gov.sa",
+    "s": [
+      [
+        "تسجيل المشتركين",
+        "مراجعة بيانات الموظفين"
+      ],
+      [
+        "استبعاد المشترك",
+        "توضيح الإجراءات والأسباب النظامية"
+      ],
+      [
+        "شهادات التأمينات",
+        "إرشاد إلى استخراج الشهادات"
+      ],
+      [
+        "تحديث الأجور",
+        "مراجعة بيانات الأجور"
+      ]
+    ],
+    "en": "Social Insurance (GOSI)",
+    "se": [
+      [
+        "Subscriber registration",
+        "Review employee information"
+      ],
+      [
+        "Subscriber deregistration",
+        "Explain procedures and lawful reasons"
+      ],
+      [
+        "Insurance certificates",
+        "Guidance on obtaining certificates"
+      ],
+      [
+        "Wage updates",
+        "Review wage information"
+      ]
+    ]
+  },
+  {
+    "n": "بلدي",
+    "c": "تراخيص",
+    "i": "🏙️",
+    "u": "https://balady.gov.sa",
+    "s": [
+      [
+        "إصدار رخصة تجارية",
+        "مراجعة النشاط والموقع والمتطلبات"
+      ],
+      [
+        "تجديد الرخصة",
+        "متابعة الوثائق والاشتراطات"
+      ],
+      [
+        "إلغاء الرخصة",
+        "إرشاد إلى إجراءات الإلغاء"
+      ],
+      [
+        "الشهادات الصحية",
+        "شرح خطوات الطلب والفحص"
+      ],
+      [
+        "رخص البناء",
+        "مراجعة المتطلبات بالتنسيق مع المختصين"
+      ]
+    ],
+    "en": "Balady",
+    "se": [
+      [
+        "Commercial license issuance",
+        "Review activity, location and requirements"
+      ],
+      [
+        "License renewal",
+        "Monitor documents and requirements"
+      ],
+      [
+        "License cancellation",
+        "Guidance on cancellation procedures"
+      ],
+      [
+        "Health certificates",
+        "Explain application and examination steps"
+      ],
+      [
+        "Building permits",
+        "Review requirements with specialists"
+      ]
+    ]
+  },
+  {
+    "n": "سلامة",
+    "c": "تراخيص",
+    "i": "🧯",
+    "u": "https://salamah.998.gov.sa",
+    "s": [
+      [
+        "ترخيص السلامة",
+        "مراجعة اشتراطات الدفاع المدني"
+      ],
+      [
+        "تجديد ترخيص السلامة",
+        "متابعة الوثائق المطلوبة"
+      ],
+      [
+        "تقارير السلامة",
+        "التنسيق مع جهات معتمدة عند الحاجة"
+      ]
+    ],
+    "en": "Salamah",
+    "se": [
+      [
+        "Safety license",
+        "Review Civil Defense requirements"
+      ],
+      [
+        "Safety license renewal",
+        "Monitor required documents"
+      ],
+      [
+        "Safety reports",
+        "Coordinate with accredited providers when needed"
+      ]
+    ]
+  },
+  {
+    "n": "المركز السعودي للأعمال",
+    "c": "أعمال",
+    "i": "📊",
+    "u": "https://business.sa",
+    "s": [
+      [
+        "قيد سجل تجاري",
+        "مراجعة النشاط والبيانات"
+      ],
+      [
+        "التأكيد السنوي للسجل",
+        "إرشاد إلى تحديث وتأكيد البيانات"
+      ],
+      [
+        "تأسيس الشركات",
+        "مراجعة بيانات الشركاء والنشاط"
+      ],
+      [
+        "حجز اسم تجاري",
+        "المساعدة في اختيار الاسم وتقديم الطلب"
+      ],
+      [
+        "شطب السجل",
+        "مراجعة الالتزامات والإجراءات"
+      ]
+    ],
+    "en": "Saudi Business Center",
+    "se": [
+      [
+        "Commercial registration",
+        "Review activity and information"
+      ],
+      [
+        "Annual registration confirmation",
+        "Guidance on updating and confirming details"
+      ],
+      [
+        "Company formation",
+        "Review partner and activity information"
+      ],
+      [
+        "Trade name reservation",
+        "Help choose a name and submit a request"
+      ],
+      [
+        "Commercial registration cancellation",
+        "Review obligations and procedures"
+      ]
+    ]
+  },
+  {
+    "n": "وزارة التجارة",
+    "c": "أعمال",
+    "i": "📁",
+    "u": "https://mc.gov.sa",
+    "s": [
+      [
+        "الاستعلام التجاري",
+        "إرشاد إلى بيانات السجل"
+      ],
+      [
+        "البلاغات التجارية",
+        "شرح قنوات تقديم البلاغ"
+      ],
+      [
+        "خدمات الشركات",
+        "إرشاد إلى الإجراءات الرسمية"
+      ]
+    ],
+    "en": "Ministry of Commerce",
+    "se": [
+      [
+        "Commercial inquiries",
+        "Guidance on registration information"
+      ],
+      [
+        "Commercial reports",
+        "Explain reporting channels"
+      ],
+      [
+        "Company services",
+        "Guidance on official procedures"
+      ]
+    ]
+  },
+  {
+    "n": "زاتكا",
+    "c": "أعمال",
+    "i": "🧾",
+    "u": "https://zatca.gov.sa",
+    "s": [
+      [
+        "التسجيل الضريبي",
+        "مراجعة متطلبات التسجيل"
+      ],
+      [
+        "ضريبة القيمة المضافة",
+        "تنظيم المستندات للإقرار بالتنسيق مع مختص"
+      ],
+      [
+        "الشهادات الزكوية",
+        "إرشاد إلى طلب الشهادة"
+      ],
+      [
+        "الفوترة الإلكترونية",
+        "شرح المتطلبات العامة"
+      ]
+    ],
+    "en": "ZATCA",
+    "se": [
+      [
+        "Tax registration",
+        "Review registration requirements"
+      ],
+      [
+        "Value added tax",
+        "Organize return documents with a specialist"
+      ],
+      [
+        "Zakat certificates",
+        "Guidance on requesting certificates"
+      ],
+      [
+        "Electronic invoicing",
+        "Explain general requirements"
+      ]
+    ]
+  },
+  {
+    "n": "ناجز",
+    "c": "أفراد",
+    "i": "⚖️",
+    "u": "https://najiz.sa",
+    "s": [
+      [
+        "الوكالات الإلكترونية",
+        "إرشاد إلى إصدار الوكالة وفسخها"
+      ],
+      [
+        "الاستعلام عن القضايا",
+        "شرح الوصول إلى بيانات القضية"
+      ],
+      [
+        "طلبات التنفيذ",
+        "إرشاد إجرائي دون استشارات قانونية"
+      ],
+      [
+        "خدمات العقارات",
+        "توضيح مسارات الخدمات المتاحة"
+      ]
+    ],
+    "en": "Najiz",
+    "se": [
+      [
+        "Electronic powers of attorney",
+        "Guidance on issuance and revocation"
+      ],
+      [
+        "Case inquiries",
+        "Explain access to case details"
+      ],
+      [
+        "Enforcement requests",
+        "Procedural guidance without legal advice"
+      ],
+      [
+        "Real estate services",
+        "Explain available service routes"
+      ]
+    ]
+  },
+  {
+    "n": "إيجار",
+    "c": "تراخيص",
+    "i": "🔑",
+    "u": "https://www.ejar.sa",
+    "s": [
+      [
+        "العقد السكني",
+        "مراجعة بيانات الأطراف والعقار"
+      ],
+      [
+        "العقد التجاري",
+        "مراجعة بيانات النشاط والعقار"
+      ],
+      [
+        "تجديد العقد",
+        "شرح الإجراءات"
+      ],
+      [
+        "توثيق العقود",
+        "التنسيق مع وسيط مرخص عند الحاجة"
+      ]
+    ],
+    "en": "Ejar",
+    "se": [
+      [
+        "Residential lease",
+        "Review parties and property information"
+      ],
+      [
+        "Commercial lease",
+        "Review business and property information"
+      ],
+      [
+        "Lease renewal",
+        "Explain procedures"
+      ],
+      [
+        "Lease documentation",
+        "Coordinate with a licensed broker when needed"
+      ]
+    ]
+  },
+  {
+    "n": "التأشيرات السعودية",
+    "c": "أفراد",
+    "i": "✈️",
+    "u": "https://ksavisa.sa",
+    "s": [
+      [
+        "الزيارة العائلية",
+        "مراجعة صلة القرابة والمستندات"
+      ],
+      [
+        "الزيارة الشخصية",
+        "شرح الشروط المتاحة"
+      ],
+      [
+        "زيارة الأعمال",
+        "مراجعة بيانات الدعوة والغرض"
+      ],
+      [
+        "متابعة التأشيرة",
+        "إرشاد إلى الاستعلام الرسمي"
+      ]
+    ],
+    "en": "Saudi Visas",
+    "se": [
+      [
+        "Family visit",
+        "Review relationship and documents"
+      ],
+      [
+        "Personal visit",
+        "Explain available conditions"
+      ],
+      [
+        "Business visit",
+        "Review invitation details and purpose"
+      ],
+      [
+        "Visa tracking",
+        "Guidance on official inquiries"
+      ]
+    ]
+  },
+  {
+    "n": "سبل",
+    "c": "أفراد",
+    "i": "📍",
+    "u": "https://splonline.com.sa",
+    "s": [
+      [
+        "العنوان الوطني",
+        "إرشاد إلى التسجيل والتحديث"
+      ],
+      [
+        "إثبات العنوان",
+        "شرح استخراج الإثبات"
+      ],
+      [
+        "عنوان المنشأة",
+        "مراجعة بيانات الموقع"
+      ]
+    ],
+    "en": "SPL",
+    "se": [
+      [
+        "National address",
+        "Guidance on registration and updates"
+      ],
+      [
+        "Proof of address",
+        "Explain obtaining proof"
+      ],
+      [
+        "Business address",
+        "Review location details"
+      ]
+    ]
+  },
+  {
+    "n": "اعتماد",
+    "c": "أعمال",
+    "i": "📑",
+    "u": "https://etimad.sa",
+    "s": [
+      [
+        "المنافسات الحكومية",
+        "إرشاد إلى البحث والمشاركة"
+      ],
+      [
+        "المطالبات المالية",
+        "مراجعة البيانات والمتطلبات"
+      ],
+      [
+        "خدمات الموردين",
+        "شرح التسجيل والإجراءات"
+      ]
+    ],
+    "en": "Etimad",
+    "se": [
+      [
+        "Government tenders",
+        "Guidance on searching and participation"
+      ],
+      [
+        "Financial claims",
+        "Review information and requirements"
+      ],
+      [
+        "Supplier services",
+        "Explain registration and procedures"
+      ]
+    ]
+  },
+  {
+    "n": "وزارة الاستثمار",
+    "c": "تراخيص",
+    "i": "📈",
+    "u": "https://misa.gov.sa",
+    "s": [
+      [
+        "التسجيل الاستثماري",
+        "مراجعة المتطلبات حسب النشاط"
+      ],
+      [
+        "تحديث بيانات المستثمر",
+        "إرشاد إلى الإجراءات"
+      ]
+    ],
+    "en": "Ministry of Investment",
+    "se": [
+      [
+        "Investment registration",
+        "Review requirements by activity"
+      ],
+      [
+        "Investor information updates",
+        "Guidance on procedures"
+      ]
+    ]
+  },
+  {
+    "n": "صناعي",
+    "c": "تراخيص",
+    "i": "🏭",
+    "u": "https://mim.gov.sa",
+    "s": [
+      [
+        "الترخيص الصناعي",
+        "مراجعة بيانات المشروع"
+      ],
+      [
+        "تحديث الترخيص",
+        "إرشاد إلى المتطلبات"
+      ]
+    ],
+    "en": "Industrial services",
+    "se": [
+      [
+        "Industrial license",
+        "Review project information"
+      ],
+      [
+        "License update",
+        "Guidance on requirements"
+      ]
+    ]
+  },
+  {
+    "n": "سابر",
+    "c": "أعمال",
+    "i": "📦",
+    "u": "https://saber.sa",
+    "s": [
+      [
+        "تسجيل المنتجات",
+        "مراجعة بيانات المنتج"
+      ],
+      [
+        "شهادات المطابقة",
+        "التنسيق مع جهات تقويم المطابقة"
+      ]
+    ],
+    "en": "Saber",
+    "se": [
+      [
+        "Product registration",
+        "Review product information"
+      ],
+      [
+        "Conformity certificates",
+        "Coordinate with conformity assessment bodies"
+      ]
+    ]
+  },
+  {
+    "n": "حساب المواطن",
+    "c": "أفراد",
+    "i": "🤝",
+    "u": "https://ca.gov.sa",
+    "s": [
+      [
+        "التسجيل",
+        "شرح الأهلية والبيانات"
+      ],
+      [
+        "تحديث البيانات",
+        "إرشاد إلى التحديث"
+      ],
+      [
+        "الاعتراض",
+        "شرح المسار الرسمي"
+      ]
+    ],
+    "en": "Citizen Account",
+    "se": [
+      [
+        "Registration",
+        "Explain eligibility and information"
+      ],
+      [
+        "Information update",
+        "Guidance on updating details"
+      ],
+      [
+        "Appeal",
+        "Explain official appeal process"
+      ]
+    ]
+  },
+  {
+    "n": "الضمان الاجتماعي",
+    "c": "أفراد",
+    "i": "🤲",
+    "u": "https://sbis.hrsd.gov.sa",
+    "s": [
+      [
+        "التسجيل",
+        "مراجعة المتطلبات"
+      ],
+      [
+        "تحديث البيانات",
+        "شرح الإجراءات"
+      ],
+      [
+        "الاعتراض",
+        "إرشاد إلى تقديم الاعتراض"
+      ]
+    ],
+    "en": "Social Security",
+    "se": [
+      [
+        "Registration",
+        "Review requirements"
+      ],
+      [
+        "Information update",
+        "Explain procedures"
+      ],
+      [
+        "Appeal",
+        "Guidance on submitting an appeal"
+      ]
+    ]
+  },
+  {
+    "n": "العمل الحر",
+    "c": "أفراد",
+    "i": "💼",
+    "u": "https://freelance.sa",
+    "s": [
+      [
+        "وثيقة العمل الحر",
+        "مراجعة المهنة والأهلية"
+      ],
+      [
+        "تجديد الوثيقة",
+        "شرح الإجراءات"
+      ]
+    ],
+    "en": "Freelance",
+    "se": [
+      [
+        "Freelance certificate",
+        "Review occupation and eligibility"
+      ],
+      [
+        "Certificate renewal",
+        "Explain procedures"
+      ]
+    ]
+  },
+  {
+    "n": "جدارات",
+    "c": "أفراد",
+    "i": "🎯",
+    "u": "https://jadarat.sa",
+    "s": [
+      [
+        "الملف المهني",
+        "مساعدة في إعداد البيانات"
+      ],
+      [
+        "البحث عن الوظائف",
+        "إرشاد إلى الفرص والتقديم"
+      ]
+    ],
+    "en": "Jadarat",
+    "se": [
+      [
+        "Professional profile",
+        "Help prepare information"
+      ],
+      [
+        "Job search",
+        "Guidance on opportunities and applications"
+      ]
+    ]
+  },
+  {
+    "n": "منشآت",
+    "c": "أعمال",
+    "i": "🚀",
+    "u": "https://www.monshaat.gov.sa",
+    "s": [
+      [
+        "برامج دعم المنشآت",
+        "إرشاد إلى البرامج المناسبة"
+      ],
+      [
+        "خدمات رواد الأعمال",
+        "شرح خيارات الدعم"
+      ]
+    ],
+    "en": "Monsha'at",
+    "se": [
+      [
+        "Business support programs",
+        "Guidance on suitable programs"
+      ],
+      [
+        "Entrepreneur services",
+        "Explain support options"
+      ]
+    ]
+  },
+  {
+    "n": "الغرف التجارية",
+    "c": "أعمال",
+    "i": "🏛️",
+    "u": "https://fsc.org.sa",
+    "s": [
+      [
+        "الاشتراك",
+        "مراجعة متطلبات العضوية"
+      ],
+      [
+        "التصديق الإلكتروني",
+        "إرشاد إلى تصديق المستندات حسب الصلاحية"
+      ]
+    ],
+    "en": "Chambers of Commerce",
+    "se": [
+      [
+        "Membership",
+        "Review membership requirements"
+      ],
+      [
+        "Electronic attestation",
+        "Guidance on attestation subject to authorization"
+      ]
+    ]
+  },
+  {
+    "n": "صحتي",
+    "c": "أفراد",
+    "i": "🏥",
+    "u": "https://www.moh.gov.sa",
+    "s": [
+      [
+        "المواعيد الصحية",
+        "إرشاد إلى القنوات الرسمية"
+      ],
+      [
+        "التقارير والإجازات",
+        "شرح الوصول إلى الخدمات دون جمع بيانات صحية"
+      ]
+    ],
+    "en": "Sehhaty",
+    "se": [
+      [
+        "Health appointments",
+        "Guidance on official channels"
+      ],
+      [
+        "Reports and sick leave",
+        "Explain access without collecting health data"
+      ]
+    ]
+  },
+  {
+    "n": "نسك",
+    "c": "أفراد",
+    "i": "🕋",
+    "u": "https://www.nusuk.sa",
+    "s": [
+      [
+        "خدمات العمرة",
+        "إرشاد إلى التصاريح والخدمات المتاحة"
+      ],
+      [
+        "خدمات الزوار",
+        "شرح القنوات الرسمية"
+      ]
+    ],
+    "en": "Nusuk",
+    "se": [
+      [
+        "Umrah services",
+        "Guidance on permits and available services"
+      ],
+      [
+        "Visitor services",
+        "Explain official channels"
+      ]
+    ]
+  },
+  {
+    "n": "إدارة المنشآت",
+    "c": "خدماتنا",
+    "i": "🗂️",
+    "u": "",
+    "s": [
+      [
+        "متابعة المنصات",
+        "تنظيم قائمة الالتزامات والمواعيد"
+      ],
+      [
+        "إدارة ملفات الموظفين",
+        "متابعة الوثائق والعقود بتفويض"
+      ],
+      [
+        "إعداد الخطابات",
+        "صياغة الخطابات والنماذج الإدارية"
+      ],
+      [
+        "متابعة المعاملات",
+        "تنسيق الطلبات مع العميل"
+      ]
+    ],
+    "en": "Business administration",
+    "se": [
+      [
+        "Platform monitoring",
+        "Organize obligations and deadlines"
+      ],
+      [
+        "Employee file management",
+        "Monitor documents and contracts with authorization"
+      ],
+      [
+        "Letter preparation",
+        "Draft administrative letters and forms"
+      ],
+      [
+        "Transaction follow-up",
+        "Coordinate requests with customers"
+      ]
+    ]
+  }
+]
